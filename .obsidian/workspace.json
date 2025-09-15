@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 250.5
   },
   "right": {
     "id": "0fb979507d2b6fc4",
@@ -182,8 +182,8 @@
   },
   "active": "24d58752c9dba59f",
   "lastOpenFiles": [
-    "().md",
     "SMTC-协议播放器适配情况.md",
+    "().md",
     "Home.md",
     "首页.md"
   ]
