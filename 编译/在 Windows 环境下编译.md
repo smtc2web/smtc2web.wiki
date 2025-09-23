@@ -1,6 +1,6 @@
 ## 前期准备
 
-- Visual Studio 2017+ | 使用 C++ 的桌面开发/ C++ 生成工具
+- Visual Studio Community / 生成工具 2017+ | 使用 C++ 的桌面开发
 - Windows SDK
 - Rustup
 
