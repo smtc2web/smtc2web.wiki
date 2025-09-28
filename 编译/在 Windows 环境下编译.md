@@ -16,9 +16,16 @@ git clone https://github.com/AkarinLiu/smtc2web.git
 git clone https://github.com/AkarinLiu/smtc2web.git -b nightly
 ```
 
+## 安装 Tauri-cli
+
+```
+cargo install create-tauri-app
+```
 ## 构建源代码
 
 ```
 cd smtc2web
-cargo build --release
+cargo tauri build
 ```
+
+构建好后，会保存在 `src-tauri\target\release\bundle\nsis` 路径，双击安装即可使用。
