@@ -7,16 +7,11 @@
 ## 克隆源代码
 
 ```
-git clone https://github.com/AkarinLiu/smtc2web.git
-```
-
-如果你想构建 Nightly 版本，请执行以下命令：
-
-```
-git clone -b nightly --recurse-submodules https://github.com/AkarinLiu/smtc2web.git 
+git clone --recurse-submodules https://github.com/AkarinLiu/smtc2web.git 
 ```
 
 ## 现有代码用户
+
 ```bash
 git pull
 git submodule update --init --recursive

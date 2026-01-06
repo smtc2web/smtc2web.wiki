@@ -167,7 +167,8 @@
   },
   "smart_notices": {
     "muted": {
-      "done_import": true
+      "done_import": true,
+      "initial_scan": true
     }
   },
   "version": ""

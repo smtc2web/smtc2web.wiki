@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "编译/在 Windows 环境下编译.md",
+                "file": "更改字体.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "在 Windows 环境下编译"
+              "title": "更改字体"
             }
           }
         ],
@@ -175,16 +175,6 @@
               "icon": "git-pull-request",
               "title": "Source Control"
             }
-          },
-          {
-            "id": "a9c06181339bb417",
-            "type": "leaf",
-            "state": {
-              "type": "smart-connections-view",
-              "state": {},
-              "icon": "smart-connections",
-              "title": "Connections"
-            }
           }
         ],
         "currentTab": 4
@@ -205,16 +195,17 @@
       "obsidian-git:Open Git source control": false,
       "smart-connections:Open: Smart Chat": false,
       "smart-connections:Smart Connections: Open connections view": false,
-      "smart-connections:Smart Connections: Open random connection": true
+      "smart-connections:Smart Connections: Open random connection": false
     }
   },
   "active": "69a843a6d4d14112",
   "lastOpenFiles": [
-    "SMTC-协议播放器适配情况.md",
     "编译/在 Windows 环境下编译.md",
+    "更改字体.md",
+    "Home.md",
+    "SMTC-协议播放器适配情况.md",
     "编译",
     "().md",
-    "Home.md",
     "首页.md"
   ]
 }
