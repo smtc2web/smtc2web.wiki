@@ -19,14 +19,14 @@ git submodule update --init --recursive
 ## 安装 Tauri-cli
 
 ```
-cargo install tauri-cli
+yarn global add tauri-cli
 ```
 
 ## 构建源代码
 
 ```
 cd smtc2web
-cargo tauri build
+yarn tauri build
 ```
 
 构建好后，会保存在 `src-tauri\target\release\bundle\nsis` 路径，双击安装即可使用。
