@@ -1,1 +1,1 @@
-Welcome to the smtc2web wiki!
+# 文档即将搬迁至 https://smtc2web.org
